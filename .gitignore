@@ -1,0 +1,22 @@
+# Environment files
+backend/.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode settings
+.vscode/
+
+# System files
+.DS_Store
+
+# Project-specific
+cuda_check.log
+pip_list.log
+logs/
+outputs/
+stable-diffusion-2-inpainting/
+sd21_venv/
+backend.log
+
